@@ -1,10 +1,14 @@
-pull the repository in wsl here: git@github.com:kryzical/neptr2_ws.git
+clone the repository in wsl here: 
+
+git clone -b neptr git@github.com:kryzical/neptr2_ws.git
 
 go the the root of the repository and reopen the container
 
 chmod +x autoign.sh
 
-source with the following: source /opt/ros/humble/setup.bash
+source with the following: 
+
+source /opt/ros/humble/setup.bash
 
 ./autoign.sh
 
