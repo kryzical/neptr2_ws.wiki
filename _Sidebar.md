@@ -7,8 +7,8 @@
 - [Installation Guide](Installation-Guide.md)
 
 ## Tutorials
-- [Basic Tutorial](Basic-Tutorial.md)
-- [Advanced Tutorial](Advanced-Tutorial.md)
+- [importing custom models](model_tutorial.md)
+
 
 ## Resources
 - [References](References.md)
